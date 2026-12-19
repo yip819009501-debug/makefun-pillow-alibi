@@ -1,4 +1,8 @@
-import { writeFileSync as fileTestimony } from "node:fs";
-const alibi = "Your Honor, I never held him down; " + "he came back at 3 a.m. smelling of instant noodles and asked me to lie to his alarm.";
-fileTestimony("/output/entry.txt", alibi);
-console.log("testimony entered:", alibi.length, "chars");
+import { writeFileSync as swearStatement } from "node:fs";
+
+const plea = "Your Honor, I never held him down; ";
+const evidence = "he came back at 3 a.m. smelling of instant noodles";
+const request = " and asked me to lie to his alarm.";
+const pillowLine = plea.concat(evidence, request);
+swearStatement("/output/entry.txt", pillowLine);
+console.log("pillow sworn in, statement length:", pillowLine.length);
